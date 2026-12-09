@@ -17,7 +17,8 @@ vi.mock('framer-motion', () => {
     motion: {
       div: ({ children, ...props }) => React.createElement('div', props, children),
       button: ({ children, ...props }) => React.createElement('button', props, children),
-      p: ({ children, ...props }) => React.createElement('p', props, children)
+      p: ({ children, ...props }) => React.createElement('p', props, children),
+      article: ({ children, layout, initial, animate, exit, ...props }) => React.createElement('article', props, children)
     },
     AnimatePresence: ({ children }) => children,
   };

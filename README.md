@@ -1,3 +1,22 @@
+# Hadits Harian
+
+Aplikasi web untuk membaca hadits Nabi ﷺ, dibangun dengan React, Tailwind CSS, dan Vite.
+
+## Fitur
+
+- **Hadits Hari Ini**: satu hadits pilihan berganti setiap hari, plus tombol "Hadits lain" untuk hadits acak
+- **Hadits Pilihan** (offline): 20 hadits populer dengan teks Arab berharakat, terjemahan Indonesia, perawi, sumber (nomor kitab), dan derajat, dikelompokkan per tema
+- **Kitab**: jelajahi 9 kitab hadits (Bukhari, Muslim, Abu Daud, Tirmidzi, Nasa'i, Ibnu Majah, Ahmad, Malik, Darimi) per halaman atau langsung ke nomor tertentu, memakai API publik [hadith-api](https://github.com/gadingnst/hadith-api) (butuh internet; URL dapat diganti lewat `VITE_HADITH_API_URL`)
+- **Pencarian**: berdasarkan kata, perawi, sumber, atau teks Arab (tanpa perlu harakat)
+- **Tersimpan**: tandai hadits favorit, tersimpan di `localStorage`
+- **Salin & Bagikan** hadits lengkap dengan sumbernya
+- **Pengaturan tampilan**: ukuran teks Arab, tampilkan/sembunyikan Arab atau terjemahan
+- Responsif dengan navigasi bawah di ponsel
+
+Kode aplikasi ada di `src/features/hadith/`. Jalankan dengan `npm install` lalu `npm start` (http://localhost:3000); uji dengan `npm test`.
+
+---
+
 # Task Dashboard
 
 A task management application that allows users to create, organize, and filter tasks using a modern, responsive UI built with React.
